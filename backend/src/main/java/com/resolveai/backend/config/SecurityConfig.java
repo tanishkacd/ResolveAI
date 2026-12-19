@@ -57,10 +57,12 @@ public class SecurityConfig {
                 )
             )
             // Authorization Rules
-            .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/api/auth/**").permitAll()
-                .anyRequest().authenticated()
-            )
+.authorizeHttpRequests(auth -> auth
+    .requestMatchers("/api/auth/**").permitAll()
+    .requestMatchers("/actuator/health").permitAll()
+    .anyRequest().authenticated()
+)
+            
             // Register JWT Filter
             .addFilterBefore(
                 jwtAuthenticationFilter,
