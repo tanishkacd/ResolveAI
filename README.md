@@ -8,9 +8,9 @@ Built using React, Spring Boot, PostgreSQL, and Google’s Gemini API, ResolveAI
 
 🌐 Live Demo
 
-Live Application: [Add your Vercel URL]
+Live Application: https://resolve-ai-nine-lilac.vercel.app
 
-Backend: [Add your Render URL]
+Backend:https://resolveai-2kom.onrender.com
 
 ✨ Features
 
